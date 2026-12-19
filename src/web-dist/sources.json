@@ -1,21 +1,22 @@
 {
  "algorithm": "sha256",
  "files": {
-  "CHANGELOG.md": "f308304de3dd6d8dc6b96eddb0c4a243a702dc7bf44f4254f6818e5f4aa051fc",
+  "CHANGELOG.md": "09470d8cf6f07e7911b254cbf6e2512a7798aaddd8ecd31c21b66b360b643d03",
   "assets/art/logo-64.png": "24e40d2680731c7f3788e7b651f94b0c328dd01a6e77cf1b0c1237a93f1e28a2",
   "docs/changelog/CHANGELOG.vi.md": "492c582da2ef3beeca672c21fc396edef1624dad365a90ca9eedda0901b65575",
   "docs/changelog/CHANGELOG.zh-CN.md": "145c72c90acfbb8995aa55a38c7f8c64149977ca762bb7b66ca5dd708344e425",
+  "docs/changelog/CHANGELOG.zh-TW.md": "429de3b708543afe2435643cf318ba492aae64589e03f6fb881ccdbadfa96712",
   "src/brand.ts": "263195b1d4b23431e58f65510ab9769110d16a6837eeef0a984226ea892bd9fb",
   "src/history.ts": "2764ab0a53b492fc6344379f006faea413b904203bbd094f141d8912b79ce705",
-  "src/i18n-dict.ts": "7b140cb68a508433adb1c66e2ddfc686576f3a420b84cc666d6a212b2d2bece6",
-  "src/i18n.ts": "9f0b3d0b472670636219dd44a6dd1911022e63a257158b044394f17a17eb7a26",
+  "src/i18n-dict.ts": "85d067d7f570f620a0c0c23ffa0fe0e3d31349cce0dad52a6847deced777bf76",
+  "src/i18n.ts": "42e7ac158ca6e947bfea7673444175b1cdb246cee5264a7ab1724947cbe26065",
   "src/image-limits.ts": "f79e98955ad6fa4fc52ae870122b78d2f696dec28c0c25ed6bfd545266ea5f4b",
   "src/images.ts": "ca3b59e685597fba51e24a36f33ef6020287402be545c67bb76bd4a957bee13e",
   "src/messages.ts": "8da11bd443047d028086c996f2330fffa86b3944225eab7e6db74d35d3f673d0",
   "src/panel/actions.ts": "a8e281e561ec11aae5dcf4b6e10c5ebe29a36581e779141f9abca417b008e48f",
   "src/panel/setup.ts": "6c5ec96763ea26fc4b1df583fdca97777f834911f39793d84d062e08aea11262",
   "src/panel/state.ts": "de59fb0e000b7200586260029d7bf11e7bb356212fb40ff7a70b01db36193464",
-  "src/panel/view.ts": "77cdc9e2b1ba54e790db203323cffdf47e865eedb67d4cf26dca98b2105f0a83",
+  "src/panel/view.ts": "8cd685189fb62cf0eb0e9c9b80a95fb8dd9c53d52eeab4b97dc9d4e89a39825f",
   "src/presets.ts": "900525ca2f26edcf851c28b3a84a3ba4a95f800c78daa957df86bdc03c1180ea",
   "src/privacy.ts": "911b8c0ed76ec599c4836f974b2323c33c1751113b7092a569bd90dd8fa0e499",
   "src/progress.ts": "a3397fe5e7b1f3b4172c54c46c89c4ecf30962b4ba3c95ac43693684e2ef6e9c",
@@ -47,6 +48,6 @@
   "web/src/orca-runtime.ts": "1016407e97708d25523cc49af9bd1f89d290e6597f910500e22f7c416f67c135",
   "web/src/sections.tsx": "368f6b8a007fb4db65dd0cf404c6a0f50376cc41f3ddd6c840d5d89493d1c585",
   "web/src/store.ts": "711d59c644dbadfbc7e37f0e8150ccc853e2a1e1981364f7a53cf380cded47ec",
-  "web/src/whats-new.tsx": "f06cefc85e1a90f8946c87a21423edce68589c10a3e077de088a174c8a132bf5"
+  "web/src/whats-new.tsx": "1d1d20120032d5b554ad67af26ecc6d5f5764f45b7c9c4c70baf739ab9c1d19f"
  }
 }
